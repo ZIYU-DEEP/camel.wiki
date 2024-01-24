@@ -1,6 +1,5 @@
-# Setup
-
 ## Installation
+[TOC]
 ### Install from PyPI
 To install the base CAMEL library:
 ```bash
