@@ -5,7 +5,7 @@
 - [Creating Your First Agent Society]()
 
 
-## Tutorials, Cookbook, and Blogs
+## Tutorials, Cookbooks, and Blogs
 - [RAG Cookbook]()
 - [Synthetic Data Generation Cookbook]()
 
