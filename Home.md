@@ -4,6 +4,11 @@
 - [Creating Your First Agent]()
 - [Creating Your First Agent Society]()
 
+# Dive into Our Agents
+- [Chat Agents]()
+- [Critic Agents]()
+- [Embodied Agents]()
+- [Task Agents]()
 
 ## Tutorials, Cookbooks, and Blogs
 - [RAG Cookbook]()
