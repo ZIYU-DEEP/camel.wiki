@@ -1,7 +1,7 @@
 ## Get Started
-- [Philosophy and Roadmap](https://github.com/ZIYU-DEEP/camel/wiki/test)
-- [Installation and Setup](https://github.com/ZIYU-DEEP/camel/wiki/test)
-- [Quick Start](https://github.com/ZIYU-DEEP/camel/wiki/test)
+- [Philosophy and Roadmap]()
+- [Installation and Setup](https://github.com/ZIYU-DEEP/camel/wiki/Installation-and-Setup)
+- [Quick Start]()
 
 ## Module Guides
 - [Agents]()
