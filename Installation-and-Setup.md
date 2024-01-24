@@ -1,4 +1,4 @@
-## Installation
+## 🕹 Installation
 
 ### [Option 1] Install from PyPI
 To install the base CAMEL library:
@@ -66,7 +66,7 @@ pip install -e .
 pip install -e '.[all]' # (Optional)
 ```
 
-## API Setup
+## 🕹 API Setup
 Our agents can be deployed with either OpenAI API or your local models.
 
 ### [Option 1] Using OpenAI API
