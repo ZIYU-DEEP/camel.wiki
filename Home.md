@@ -4,6 +4,11 @@
 - [Creating Your First Agent]()
 - [Creating Your First Agent Society]()
 
+
+## Tutorials, Cookbook, and Blogs
+- [RAG Cookbook]()
+- [Synthetic Data Generation Cookbook]()
+
 ## Module Guides
 - [Agents]()
 - [Societies]()
@@ -16,7 +21,3 @@
 - [Models]()
 - [Responses]()
 - [Types]()
-
-## Cookbook
-- [RAG Cookbook]()
-- [Synthetic Data Generation Cookbook]()
