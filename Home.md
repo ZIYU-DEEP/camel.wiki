@@ -1,8 +1,8 @@
 ## Get Started
 - [Philosophy and Roadmap]()
 - [Installation and Setup](https://github.com/ZIYU-DEEP/camel/wiki/Installation-and-Setup)
-- [Creating Your First Agent]()
-- [Creating Your First Agent Society]()
+- [Quick-start: Creating Your First Agent]()
+- [Quick-start: Creating Your First Agent Society]()
 
 ## Dive into Our Agents
 - [Chat Agents]()
