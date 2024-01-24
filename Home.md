@@ -7,7 +7,7 @@
 
 ## Tutorials, Cookbooks, and Blogs
 - [RAG Cookbook]()
-- [Synthetic Data Generation Cookbook]()
+- [How-To: Generate Synthetic Datasets with CAMEL]()
 
 ## Module Guides
 - [Agents]()
